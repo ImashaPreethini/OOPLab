@@ -1,8 +1,6 @@
 
 
 package Lab4;
-
-public class Question1 {
     
 public abstract class StaffMember {
     
@@ -40,4 +38,4 @@ public abstract class StaffMember {
   
     public abstract double calculateMonthlyPayment();
 }  
-}
+
